@@ -1,0 +1,17 @@
+{
+  "name": "lawtoolbox",
+  "owner": {
+    "name": "LawToolBox.com, Inc.",
+    "url": "https://lawtoolbox.com/"
+  },
+  "metadata": {
+    "description": "LawToolBox plugins for Claude."
+  },
+  "plugins": [
+    {
+      "name": "lawtoolbox",
+      "source": "./",
+      "description": "LawToolBox MCP connector plus matter, deadline and support skills."
+    }
+  ]
+}

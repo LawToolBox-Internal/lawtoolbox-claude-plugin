@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "lawtoolbox": {
+      "type": "http",
+      "url": "https://mcp.lawtoolbox.com/mcp"
+    }
+  }
+}

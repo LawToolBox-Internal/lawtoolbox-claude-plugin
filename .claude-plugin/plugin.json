@@ -1,0 +1,19 @@
+{
+  "name": "lawtoolbox",
+  "version": "1.0.4",
+  "description": "LawToolBox for Claude: the LawToolBox MCP connector plus skills to create matters (with their Microsoft 365 group), show a matter status card, list upcoming deadlines, extract deadlines from court orders, analyze a deadline, and answer LawToolBox support questions.",
+  "author": {
+    "name": "LawToolBox.com, Inc.",
+    "url": "https://lawtoolbox.com/"
+  },
+  "homepage": "https://lawtoolbox.com/",
+  "privacyPolicyUrl": "https://lawtoolbox.com/privacy-policy/",
+  "keywords": [
+    "legal",
+    "deadlines",
+    "docketing",
+    "matters",
+    "microsoft-365"
+  ],
+  "license": "MIT"
+}
