@@ -11,6 +11,19 @@ Bundles the LawToolBox MCP server (`https://mcp.lawtoolbox.com/mcp`) with six sk
 | `lawtoolbox-deadline-analyzer` | Explains one deadline and drafts a response |
 | `lawtoolbox-support` | Answers LawToolBox how-to and support questions |
 
+## What the LawToolBox server can do in your name
+
+The bundled LawToolBox MCP server acts as the signed-in user, inside that user's own firm, with that user's LawToolBox permissions. Besides reading matters, deadlines, reports and files, its tools can:
+
+- **Delete**: delete deadlines, appointments and trigger dates on a matter. Deleted deadlines remain listed in LawToolBox's deleted-deadlines report.
+- **Change access**: share or unshare a matter with firm users (by user or email); create a Microsoft 365 group for a matter and add the matter's users to it; create or update LawToolBox users in the firm; grant or revoke firm admin access and docketing permissions.
+- **Publish**: add, update or remove deadlines and appointments on a matter's Microsoft 365 group calendar, where every group member sees them; save conversation content as a file in the matter's SharePoint document library, visible to group members (a file with the same name is overwritten).
+- **Change records**: create, update, close or reopen matters; add or change deadlines, appointments, contacts, tags and case notes.
+
+The server does not send email or chat messages and does not make payments.
+
+The skills in this plugin ask the user to confirm before anything is created, changed, shared or deleted.
+
 ## Install
 
 **Claude Code**
