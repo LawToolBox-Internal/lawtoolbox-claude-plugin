@@ -61,11 +61,11 @@ Lead with a one-line summary ("12 deadlines across 4 matters; 1 past due,
 | Date | Matter | Deadline | Tags / Links |
 |---|---|---|---|
 | Dec 15 | [Smith v. Jones](https://app.lawtoolbox.com/#/matter/1279144/deadlines) | ~~File initial disclosures~~ **(past due)** | |
-| Dec 18 | [Smith v. Jones](https://app.lawtoolbox.com/#/matter/1279144/deadlines) | Serve notice of expert depo – BY MAIL | #discovery · [CCP 2025.270(a)](https://…) |
+| Dec 18 | [Smith v. Jones](https://app.lawtoolbox.com/#/matter/1279144/deadlines) | Serve notice of expert depo – BY MAIL | #discovery · [CCP 2025.270(a)](https://leginfo.legislature.ca.gov) |
 | Dec 22 | [Acme v. Beta](https://app.lawtoolbox.com/#/matter/966449/deadlines) | Supplement expert witness list ⚠️ **Trigger needed** | #next:rebuttalexpertdisclosure |
 
 - **Matter name** is always a link:
-  `https://app.lawtoolbox.com/#/matter/{MatterNumberLTB}/deadlines`
+  `https://app.lawtoolbox.com/#/matter/123456/deadlines`, with the matter's MatterNumberLTB in place of 123456
 - **Past-due rows**: strike through and add "(past due)" in words.
 - **Tags** come from `TagTitles` (comma-separated, `#`-prefixed). Ignore
   `DeadlineTags`; it is empty in practice.
@@ -85,15 +85,16 @@ After the table, offer follow-ups the user can just say:
 
 ## Step 6: Trigger dates that still need entering (`next:` tags)
 
-A `next:<tag>` tag means: once this deadline passes, a trigger date named
-`<tag>` should be entered so the ruleset can calculate the deadlines that
+A `next:` tag (for example `next:rebuttalexpertdisclosure`) means: once this
+deadline passes, a trigger date with the same name after `next:`
+(`rebuttalexpertdisclosure`) should be entered so the ruleset can calculate the deadlines that
 follow from it. If nobody enters it, a whole chain of deadlines never
 appears. A deadline can carry more than one `next:` tag; check each.
 
-For each `next:<tag>`:
+For each `next:` tag:
 
 1. **Is it already entered?** Call `ltb_list_deadlines(matterID)` and look
-   for a row whose `TagTitles` contains the plain `<tag>` (no `next:`) with a
+   for a row whose `TagTitles` contains the same name without `next:` with a
    real date. If found, nothing to flag.
 2. **Identify the trigger.** Get `ToolSetID` from `ltb_get_matter`. Call
    `ltb_trigger_lookup` with `triggerID` = the **toolset ID** (the parameter

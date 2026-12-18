@@ -72,7 +72,8 @@ the group again: the Step 2 confirmation covered it, even though the
 platform names the group; there is no name parameter.
 
 Then report both together: the matter name, matter number/ID, its link
-(`https://app.lawtoolbox.com/#/matter/{MatterNumberLTB}/deadlines`) and
+(`https://app.lawtoolbox.com/#/matter/123456/deadlines`, with the
+matter's MatterNumberLTB in place of 123456) and
 whether the group was created.
 
 - **Group call fails** → the matter stays; never delete or re-create it.

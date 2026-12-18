@@ -24,23 +24,10 @@ The server does not send email or chat messages and does not make payments.
 
 The skills in this plugin ask the user to confirm before anything is created, changed, shared or deleted.
 
-## Install
+## Getting started
 
-**Claude Code**
-
-```
-/plugin marketplace add <org>/<repo>
-/plugin install lawtoolbox@lawtoolbox
-```
-
-**Claude desktop / claude.ai (Team or Enterprise)**: an org owner uploads this folder (zipped) as an organization plugin; members get the skills and the connector together.
-
-On first use, each user signs in to the LawToolBox connector with their Microsoft account. They also need a LawToolBox account, and their firm needs Beta AI enabled.
-
-## Keeping in step
-
-The skill text is shared with the Microsoft 365 Copilot package. Edit `Projects/lawtoolbox-skills-src/skills` (the master copy), then copy it into both packages.
+Add LawToolBox from the Claude directory, or have your organization owner add it for everyone. The first time you use it, sign in to the LawToolBox connector with your Microsoft account. You also need a LawToolBox account, and your firm needs Beta AI enabled.
 
 ## License
 
-The plugin files (skills, manifests, README) are MIT licensed; see `LICENSE`. The license covers these files only. Using the LawToolBox service and MCP server requires a LawToolBox account and is governed by the [LawToolBox terms of use](https://lawtoolbox.com/terms-of-use/) and [privacy policy](https://lawtoolbox.com/privacy-policy/).
+The plugin files are MIT licensed. The license covers these files only. Using the LawToolBox service and MCP server requires a LawToolBox account and is governed by the [LawToolBox terms of use](https://lawtoolbox.com/terms-of-use/) and [privacy policy](https://lawtoolbox.com/privacy-policy/).

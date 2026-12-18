@@ -102,10 +102,10 @@ recalculation or causes one the user did not intend.
 ```
 | # | Add? | Date | Event | Status | Notes | Source |
 |---|---|---|---|---|---|---|
-| 1 | [x] | 2027-03-15 | Expert disclosure deadline | New | ¶4 | [order.pdf](…) |
-| 2 | [ ] | 2027-04-01 | Close of fact discovery | Duplicate | matches #123456H2, same date | [order.pdf](…) |
-| 3 | [x] | 2027-05-10 | Dispositive motion deadline | Updated | was 2027-04-20 on #123456H5 | [order.pdf](…) |
-| 4 | Ad hoc ( ) / Trigger ( ) | 2027-01-10 | Date complaint served | Trigger candidate | "Date the Complaint was formally served" – drives 6 deadlines; not yet set. Choose one. | [order.pdf](…) |
+| 1 | [x] | 2027-03-15 | Expert disclosure deadline | New | ¶4 | order.pdf |
+| 2 | [ ] | 2027-04-01 | Close of fact discovery | Duplicate | matches #123456H2, same date | order.pdf |
+| 3 | [x] | 2027-05-10 | Dispositive motion deadline | Updated | was 2027-04-20 on #123456H5 | order.pdf |
+| 4 | Ad hoc ( ) / Trigger ( ) | 2027-01-10 | Date complaint served | Trigger candidate | "Date the Complaint was formally served" – drives 6 deadlines; not yet set. Choose one. | order.pdf |
 ```
 
 - Omit the Source column if there is no link (chat attachments have none).

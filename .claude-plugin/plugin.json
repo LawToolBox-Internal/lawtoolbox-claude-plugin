@@ -1,6 +1,6 @@
 {
   "name": "lawtoolbox",
-  "version": "1.0.5",
+  "version": "1.0.6",
   "description": "LawToolBox for Claude: the LawToolBox MCP connector plus skills to create matters (with their Microsoft 365 group), show a matter status card, list upcoming deadlines, extract deadlines from court orders, analyze a deadline, and answer LawToolBox support questions. Acting as the signed-in user, the connector can delete deadlines and appointments, share or unshare matters, create Microsoft 365 groups, manage firm users and admin access, and publish to matter group calendars and SharePoint libraries; see the README.",
   "author": {
     "name": "LawToolBox.com, Inc.",

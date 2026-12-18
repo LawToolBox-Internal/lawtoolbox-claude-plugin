@@ -82,7 +82,7 @@ Use this layout (Markdown works in Copilot and Cowork):
 ## [Matter name]  ·  [CLOSED – if IsActive is false]
 **Matter #:** [MatterNumber, or MatterNumberLTB labeled "LawToolBox ID"]  ·  **Case #:** [PublicCaseNumber, linked if PublicCaseLink exists]
 **Venue / ruleset:** [venue]
-[Open dashboard](https://app.lawtoolbox.com/#/matter/{MatterNumberLTB}/dashboard) · [Open deadline chart](https://app.lawtoolbox.com/#/matter/{MatterNumberLTB}/deadlines)
+[Open dashboard](https://app.lawtoolbox.com/#/matter/123456/dashboard) · [Open deadline chart](https://app.lawtoolbox.com/#/matter/123456/deadlines) (put the matter's MatterNumberLTB in place of 123456)
 
 **Description:** [omit this line if empty]
 **Team:** Jane Smith (Lead) · Alex Chen (Paralegal) · …
@@ -109,7 +109,7 @@ List what needs attention, most important first. Check for:
 - Items due in the next 1–2 days.
 - Items that fell past due in the last few business days and look
   unresolved (the card only looks forward, so this is where they surface).
-- Unresolved `next:<tag>` tags near the window – a trigger date may still
+- Unresolved `next:` tags near the window – a trigger date may still
   need entering before downstream deadlines can calculate.
 - `UnsyncedDeadline > 0` – those items are not on anyone's calendar.
 - No one marked as lead.
